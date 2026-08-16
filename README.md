@@ -1,2 +1,2 @@
-# Git Tekrar Projesi - main versiyonu
+# MAIN BRANCH BURADA
 Bu ozellik-branch icinde eklendi
