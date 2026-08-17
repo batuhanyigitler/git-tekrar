@@ -7,3 +7,5 @@ satir A
 unuttugum satir
 main satiri
 main2 satiri
+rebase2 satiri
+
