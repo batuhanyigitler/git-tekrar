@@ -5,3 +5,4 @@ Bu ozellik-branch icinde eklendi
 test satiri 1
 satir A
 unuttugum satir
+main satiri
