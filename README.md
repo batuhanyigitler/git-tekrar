@@ -6,3 +6,4 @@ test satiri 1
 satir A
 unuttugum satir
 main satiri
+main2 satiri
