@@ -10,3 +10,4 @@ main2 satiri
 rebase2 satiri
 
 yeni bir satir
+pull testi
